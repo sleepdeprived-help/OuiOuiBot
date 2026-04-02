@@ -23,7 +23,7 @@ public class MainListener extends ListenerAdapter
         Message message = event.getMessage();
         String content = message.getContentRaw().toLowerCase();
 
-        if(content.contains("france") || content.contains("baguette") || content.contains("napoleon") || content.contains("carlos") || content.contains("french") || content.contains("spy") || content.contains("paris") || content.contains("snail") || content.contains("snails"))
+        if(content.contains("france") || content.contains("baguette") || content.contains("napoleon") || content.contains("fanboy") || content.contains("french") || content.contains("spy") || content.contains("paris") || content.contains("snail") || content.contains("snails"))
         {
             MessageChannel channel = event.getChannel();
             message.addReaction(emojiToUse).queue();
